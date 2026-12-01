@@ -10,6 +10,7 @@
 
 <sup>1</sup>University of Edinburgh &nbsp; <sup>2</sup>Stanford University &nbsp; <sup>3</sup>NovaCore
 
+[**Paper (arXiv)**](https://arxiv.org/abs/2611.39124) &nbsp;|&nbsp;
 [**Project page**](https://wangmiaowei.github.io/TTS4D/) &nbsp;|&nbsp;
 [**Weights** 🤗](https://huggingface.co/miaoweiwang/TTS4D) &nbsp;|&nbsp;
 [**Live demo**](https://wangmiaowei.github.io/TTS4D/demo.html) &nbsp;|&nbsp;
@@ -150,7 +151,7 @@ Training code and the interactive web viewer are not included; everything else u
 @article{wang2026tts,
   title   = {A Test-Time Solver for Uncertainty-Aware 4D Novel View Synthesis},
   author  = {Wang, Miaowei and Cao, Zhi and Xu, Jingwei and Mac Aodha, Oisin and Vaxman, Amir},
-  journal = {arXiv preprint},
+  journal = {arXiv preprint arXiv:2611.39124},
   year    = {2026}
 }
 ```
