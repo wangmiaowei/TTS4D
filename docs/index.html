@@ -16,7 +16,7 @@
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
   onload="renderMathInElement(document.body,{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}]})"></script>
-<link rel="stylesheet" href="static/css/style.css?v=20261201131650">
+<link rel="stylesheet" href="static/css/style.css?v=20261201141126">
 </head>
 <body>
 
@@ -45,7 +45,9 @@
       <a class="btn" id="lnk-hf" href="https://huggingface.co/miaoweiwang/TTS4D" target="_blank" rel="noopener"><span class="emoji">🤗</span>Weights</a>
       <a class="btn" id="lnk-video" href="#video"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.8 3.1z"/></svg>Video</a>
       <a class="btn" id="lnk-slides" href="https://huggingface.co/datasets/miaoweiwang/TTS4D-media/resolve/main/slides/TTS_talk.pptx" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 17v4M8 21h8" stroke="currentColor" stroke-width="2"/></svg>Slides</a>
+      <!-- Live demo: hidden until the public demo is ready
       <a class="btn btn-accent" id="lnk-demo" href="demo.html" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path fill="currentColor" d="M10 8l6 4-6 4z"/></svg>Live Demo</a>
+      -->
     </nav>
     <div class="scroll-hint" aria-hidden="true">scroll</div>
   </div>
@@ -55,7 +57,7 @@
   <a class="brand" href="#">TTS</a>
   <div class="tn-links">
     <a href="#video">Video</a><a href="#method">Method</a><a href="#compare">Comparisons</a><a href="#robust">Robustness</a>
-    <a href="#results">Results</a><a href="#uncertainty">Uncertainty</a><a href="#demo">Demo</a><a href="#bibtex">BibTeX</a>
+    <a href="#results">Results</a><a href="#uncertainty">Uncertainty</a><!-- <a href="#demo">Demo</a> --><a href="#bibtex">BibTeX</a>
   </div>
   <div class="tn-ext">
     <a href="https://github.com/wangmiaowei/TTS4D" target="_blank" rel="noopener">Code</a>
@@ -338,7 +340,7 @@
   </div>
 </section>
 
-<!-- ======================= DEMO ======================= -->
+<!-- ======================= DEMO (hidden until the public demo is ready) =======================
 <section class="section demo-sec" id="demo">
   <div class="container">
     <div class="demo-card">
@@ -351,6 +353,7 @@
     </div>
   </div>
 </section>
+-->
 
 <!-- ======================= BIBTEX ======================= -->
 <section class="section alt" id="bibtex">
@@ -374,8 +377,8 @@
   <p>Page template written for this project. Comparison videos use the authors' released checkpoints of each baseline.</p>
 </footer>
 
-<script src="static/js/config.js?v=20261201131650"></script>
-<script src="static/js/cases.js?v=20261201131650"></script>
-<script src="static/js/main.js?v=20261201131650"></script>
+<script src="static/js/config.js?v=20261201141126"></script>
+<script src="static/js/cases.js?v=20261201141126"></script>
+<script src="static/js/main.js?v=20261201141126"></script>
 </body>
 </html>
